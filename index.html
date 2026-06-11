@@ -1,0 +1,68 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+<!-- Fuente Montserrat-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+	
+<!-- Estilos-->	
+<style>
+
+	body{ 
+		margin: 0;
+		font-family: 'Montserrat', sans-serif;
+      	background-color: white;
+	}
+	
+	.hero{
+		min-height: 80vh;
+		display: grid;
+		align-items: center;
+		padding: 60px;
+		background-image: url(img/img1.jpg);
+		background-attachment: fixed; /* Ponemos el efectos paralax en la imagen de fondo */	
+		background-repeat: no-repeat; /* La imagen de fondo no se repite */
+		background-size: cover; /* la imagen cubre todo el espacio */
+
+	}
+	
+	.hero-titulo{
+		
+		font-size: clamp(30px, 6vw, 62px); /* Es para el diseño responsive. Según el tamaño de la pantalla va a calcular el mínimo, el ideal (vw: viweport width) y el máximo */
+		color: white;
+		font-weight: 800px; /* negrita */
+
+	}
+	
+	.hero-subtitulo{
+		font-size: 22px;
+		font-weight: 600px;
+		color: azure;
+	}
+	
+	.hero-texto{
+		max-width: 600px; /* es para que el texto no sea más grande que la mitad de la pantalla */
+		line-height: 1.6; /* interlineado */
+		color: white;
+	}
+
+</style>
+
+<body>
+	
+	<section class="hero">
+		<div>
+			<h1 class="hero-titulo">Hola, Soy Candela</h1>
+			<h2 class="hero-subtitulo">Diseñadora Multimedial</h2>
+			<p class="hero-texto">Me apasiona darle vida a los proyectos através del motion y el 3D. Me egresé de Diseñadora Multimedial en DaVinci en 206, y ctualmente estoy estudiando la Licenciatura en Comunicación Digital e Interactiva en la UCA</p>
+			<a href="#" class="button">Ver CV</a>
+		</div> 
+		
+	</section>
+</body>
+</html>
